@@ -1,0 +1,21 @@
+{
+  "name": "SimLife.UI",
+  "rootNamespace": "SimLife.UI",
+  "references": [
+    "SimLife.Shared",
+    "SimLife.Core",
+    "SimLife.Economy",
+    "UnityEngine.UI",
+    "SimLife.World",
+    "SimLife.Player"
+  ],
+  "includePlatforms": [],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": true,
+  "defineConstraints": [],
+  "versionDefines": [],
+  "noEngineReferences": false
+}

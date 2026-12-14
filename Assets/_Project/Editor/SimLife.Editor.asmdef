@@ -1,0 +1,29 @@
+{
+  "name": "SimLife.Editor",
+  "rootNamespace": "SimLife.EditorTools",
+  "references": [
+    "SimLife.Shared",
+    "SimLife.Core",
+    "SimLife.World",
+    "SimLife.Player",
+    "SimLife.NPC",
+    "SimLife.Economy",
+    "SimLife.UI",
+    "Unity.RenderPipelines.Universal.Runtime",
+    "Unity.RenderPipelines.Core.Runtime",
+    "Unity.Burst",
+    "Unity.Collections",
+    "Unity.Mathematics"
+  ],
+  "includePlatforms": [
+    "Editor"
+  ],
+  "excludePlatforms": [],
+  "allowUnsafeCode": true,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": false,
+  "defineConstraints": [],
+  "versionDefines": [],
+  "noEngineReferences": false
+}

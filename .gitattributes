@@ -1,0 +1,31 @@
+* text=auto eol=lf
+*.cs text diff=csharp
+*.json text
+*.asmdef text
+*.md text
+*.xml text
+
+*.unity text
+*.prefab text
+*.asset text
+*.meta text
+
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.tga binary
+*.psd binary
+*.exr binary
+*.fbx binary
+*.obj binary
+*.blend binary
+*.wav binary
+*.mp3 binary
+*.ogg binary
+*.mp4 binary
+*.ttf binary
+*.otf binary
+*.dll binary
+*.a binary
+*.so binary
+*.unitypackage binary

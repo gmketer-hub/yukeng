@@ -1,0 +1,33 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: dafcacc4387a26741b51060815c6d3e4, type: 3}
+  m_Name: WorldConfig
+  m_EditorClassIdentifier: SimLife.World::SimLife.World.WorldConfig
+  seed: 20261213
+  loadRadiusChunks: 5
+  unloadRadiusChunks: 7
+  generationBudgetMs: 6
+  maxGenStartsPerFrame: 4
+  maxMeshUploadsPerFrame: 2
+  seaLevel: 40
+  baseHeight: 34
+  hillAmplitude: 18
+  mountainAmplitude: 46
+  mountainCoverage: 0.22
+  lakeChance: 0.18
+  forestDensity: 0.5
+  treeMaxTrunk: 5
+  coalChance: 0.03
+  ironChance: 0.015
+  opaqueShaderName: Universal Render Pipeline/Lit
+  addCollider: 1
+  waterColor: {r: 0.15, g: 0.38, b: 0.58, a: 0.72}
